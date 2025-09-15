@@ -1,0 +1,57 @@
+/* ----- MAIN ----- */
+
+/* 🖼️ Carrusel principal (hero de la home) */
+.carousel-inner img {
+  object-fit: cover;
+  height: 60vh;
+}
+
+/* 🎥 Video de la sección 2 */
+.eden-video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* 🌑 Fondo negro de la sección 3 */
+.bg-dark {
+  background-color: var(--negro) !important;
+  border-top: 10px solid var(--dorado);
+}
+
+/* 🖼️ Imágenes en general */
+.eden-img {
+  object-fit: cover;
+}
+
+/* 🎠 Carrusel en sección 3 con altura fija y estilo uniforme */
+#section3Carousel {
+  max-width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4); /* misma sombra que el video */
+}
+
+#section3Carousel .carousel-inner {
+  height: 400px; /* 🔧 Altura fija para todas las imágenes */
+}
+
+#section3Carousel img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%; /* todas las imágenes ocupan el mismo alto */
+  border-radius: 12px;
+}
+
+/* 📏 Espaciado en sección 3 */
+section.container-fluid.bg-dark {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+section.container-fluid.bg-dark .row {
+  align-items: center;
+  column-gap: 3rem;
+}

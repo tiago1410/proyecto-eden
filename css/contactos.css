@@ -1,0 +1,66 @@
+/* ================= CONTACTO ================= */
+
+/* Contenedor principal del contacto */
+.contacto-container {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* Formulario */
+.contacto-form {
+  background-color: var(--blanco);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto hover */
+.contacto-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Labels */
+.contacto-form label {
+  font-weight: 500;
+  color: var(--negro);
+}
+
+/* Inputs y textarea */
+.contacto-form input,
+.contacto-form textarea {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+}
+
+/* Botón */
+.contacto-form button {
+  background-color: var(--dorado);
+  color: var(--blanco);
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.contacto-form button:hover {
+  background-color: #e0b500; /* un dorado más intenso al pasar el mouse */
+}
+
+/* Texto descriptivo */
+.section-text {
+  line-height: 1.8;
+  color: var(--negro);
+  max-width: 600px;
+  margin: 0 auto 3rem auto;
+  text-align: center;
+}
+
+/* Responsive: que se vea bien en móviles */
+@media (max-width: 768px) {
+  .contacto-form {
+    padding: 1.5rem;
+  }
+}

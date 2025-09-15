@@ -1,0 +1,52 @@
+/* ----- FOOTER ----- */
+.footer {
+  background-color: var(--blanco);
+  color: var(--negro);
+  border-top: 10px solid var(--dorado);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer-logo-img {
+  max-height: 200px;
+}
+
+.footer-links a {
+  color: var(--negro);
+  text-decoration: none;
+  margin: 0 0.5rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--dorado);
+}
+
+.footer-social .social-link {
+  color: var(--negro);
+  font-size: 1.5rem;
+  margin-left: 1rem;
+  transition: color 0.3s ease;
+}
+
+.footer-social .social-link:hover {
+  color: var(--dorado);
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  color: var(--negro);
+  margin-top: 1rem;
+}
+
+.footer-link {
+  color: var(--negro);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: var(--dorado);
+  text-decoration: underline;
+}

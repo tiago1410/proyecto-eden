@@ -1,0 +1,22 @@
+/* 🌐 Estilos generales */
+body {
+  margin: 0;
+  background-color: var(--gris);
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--negro);
+  margin-bottom: 1rem;
+}
+
+.section-text {
+  font-size: 1.1rem;
+  color: var(--negro);
+  line-height: 1.7;
+}
+
+.text-dorado {
+  color: var(--dorado);
+}
